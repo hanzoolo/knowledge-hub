@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Knowledge Hub
+GenericName=Study pack reader
+Comment=Read verified study packs made by kh (SUPER+K)
+Exec=khreader
+Icon=accessories-dictionary
+Terminal=false
+Categories=Education;
+StartupWMClass=dev.knowledgehub.Reader

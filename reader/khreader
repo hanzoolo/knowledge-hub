@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Open the Knowledge Hub reader (verified study packs). Single instance.
+#   --toggle   close it instead when it is the focused window   (SUPER+K)
+# setsid: detached from the caller. cairo + no GL: the reader draws with cairo
+# only; GTK's default renderer loads the NVIDIA driver into the process.
+GSK_RENDERER=cairo GDK_DISABLE=gl,vulkan exec setsid -f python3 "$(dirname "$(readlink -f "$0")")/khreader.py" "$@" >>"${XDG_CACHE_HOME:-$HOME/.cache}/knowledge-hub-reader.log" 2>&1
