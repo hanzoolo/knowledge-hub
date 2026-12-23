@@ -2,7 +2,7 @@
 
 Give it a topic, get a **verified study pack**. Opus plans the pack and writes the chapters, Gemini researches claim by claim, a script checks every claim against its real source, and ChatGPT reviews each claim against that source passage. You read the result in Obsidian or in the GTK4 reader.
 
-![The reader](docs/screenshots/reader.png)
+![The reader](docs/screenshots/reader.jpg)
 
 *Part of [uyanArch](https://github.com/hanzoolo/uyanArch). The pack in the screenshot was made by `kh`.*
 
